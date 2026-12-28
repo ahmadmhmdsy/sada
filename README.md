@@ -9,14 +9,14 @@
 
 **Arabic-first speech-to-text for Windows — free, private and fully offline.**
 
-[![CI](https://github.com/alshahia/sada/actions/workflows/ci.yml/badge.svg)](https://github.com/alshahia/sada/actions/workflows/ci.yml)
-[![Download for Windows](docs/media/badges/download.svg)](https://github.com/alshahia/sada/releases/latest)
+[![CI](https://github.com/ahmadmhmdsy/sada/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmadmhmdsy/sada/actions/workflows/ci.yml)
+[![Download for Windows](docs/media/badges/download.svg)](https://github.com/ahmadmhmdsy/sada/releases/latest)
 ![Platform: Windows 10 / 11 x64](docs/media/badges/platform.svg)
 ![Arabic-first: ar-IQ and RTL](docs/media/badges/arabic-first.svg)
 ![License: MIT](docs/media/badges/license.svg)
 ![Privacy: offline, no telemetry](docs/media/badges/privacy.svg)
 
-[العربية (Arabic)](README.ar.md) · [Download](https://github.com/alshahia/sada/releases/latest) · [Website](https://alshahia.github.io/sada/en/) · [Documentation](#documentation) · [Verified release](#verified-build-and-release-evidence)
+[العربية (Arabic)](README.ar.md) · [Download](https://github.com/ahmadmhmdsy/sada/releases/latest) · [Website](https://ahmadmhmdsy.github.io/sada/en/) · [Documentation](#documentation) · [Verified release](#verified-build-and-release-evidence)
 
 </div>
 
@@ -37,7 +37,7 @@ account.
 > every change, and a stronger release chain (the engine reports `v0.6.16-sada.2`, and
 > `SHA256SUMS.txt` is covered by the build-provenance attestations). No UI, engine, model or
 > feature change; the five-user Arabic gate is still the next UX step. See the
-> [release notes](https://github.com/alshahia/sada/releases/tag/v3.11.0).
+> [release notes](https://github.com/ahmadmhmdsy/sada/releases/tag/v3.11.0).
 
 ## What makes Sada Arabic-first
 
@@ -103,7 +103,7 @@ other way around:
 ### Standard installer (recommended)
 
 1. Download **`Sada_3.11.0_x64-setup.exe`** (about 45 MB) from the
-   [latest release](https://github.com/alshahia/sada/releases/latest).
+   [latest release](https://github.com/ahmadmhmdsy/sada/releases/latest).
 2. Verify it (recommended — see [verify the download](#verify-the-download)).
 3. Run the installer. It installs per-user into `%LOCALAPPDATA%\Sada\`; no administrator
    rights are required.
@@ -256,7 +256,8 @@ security and procurement material is listed under [documentation](#documentation
 ## Privacy and network
 
 - No analytics, telemetry, crash reporting, account or auto-update.
-- Audio, video and transcripts never leave the computer.
+- Audio and video never leave the computer, and neither do transcripts, unless you set up a
+  cloud AI provider with your own key: the text you ask it to work on is then sent to that provider.
 - Network is used only for actions *you* start: downloading a model, importing from a media URL
   with yt-dlp, or a summary provider you configure with your own key — and a managed policy can
   forbid all of them.
@@ -284,7 +285,7 @@ Every release is built from this repository by GitHub Actions and then verified 
 
 Evidence: [docs/VERIFICATION.md](docs/VERIFICATION.md) · [acceptance matrix](docs/ACCEPTANCE.md) ·
 [production-readiness statement](docs/PRODUCTION-READINESS.md) ·
-[v3.11.0 release](https://github.com/alshahia/sada/releases/tag/v3.11.0).
+[v3.11.0 release](https://github.com/ahmadmhmdsy/sada/releases/tag/v3.11.0).
 
 ## How Sada compares
 
@@ -321,7 +322,7 @@ Prerequisites: [Rust](https://rustup.rs), Node.js 22+, pnpm 10.4.1 (corepack) an
 [chore](https://getchore.github.io/chore/).
 
 ```powershell
-git clone https://github.com/alshahia/sada.git
+git clone https://github.com/ahmadmhmdsy/sada.git
 cd sada
 chore setup x86_64-pc-windows-msvc   # downloads the pinned vibe-server + ffmpeg sidecars
 cd desktop
@@ -430,7 +431,7 @@ GPLv3 build; read [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) before redist
 
 Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). For security reports
 use GitHub Security Advisories, see [SECURITY.md](SECURITY.md). If Sada saves you time, a star helps
-other Arabic users find it: [github.com/alshahia/sada](https://github.com/alshahia/sada).
+other Arabic users find it: [github.com/ahmadmhmdsy/sada](https://github.com/ahmadmhmdsy/sada).
 
 ## Licence and attribution
 
